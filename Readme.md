@@ -8,7 +8,7 @@ Welcome to **Spring Labs**! This repository serves as a centralized hub for Spri
 
 | Project | Domain | Key Tech Stack | Status |
 | :--- | :--- | :--- | :---: |
-| 🛠️ [Spring Try Harad Days](./backend-spring-labs/) | Backend Development / REST API | Java, Spring Boot, Maven | Work in Progress |
+| 🛠️ [backend](./backend-spring-labs/) | Backend Development / REST API | Java, Spring Boot, Maven | Work in Progress |
 
 ---
 
